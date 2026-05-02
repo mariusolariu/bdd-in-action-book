@@ -30,10 +30,10 @@
   },
   "homepage": "https://github.com/bdd-in-action/second-edition#readme",
   "dependencies": {
-    "@cucumber/cucumber": "^7.3.2",
+    "@cucumber/cucumber": "^12.8.2",
     "@serenity-js/console-reporter": "^3.0.0-rc",
     "@serenity-js/core": "^3.0.0-rc",
-    "@serenity-js/cucumber": "^3.0.0-rc",
+    "@serenity-js/cucumber": "^3.42.2",
     "@serenity-js/web": "^3.0.0-rc",
     "@serenity-js/playwright": "^3.0.0-rc",
     "@serenity-js/rest": "^3.0.0-rc",
